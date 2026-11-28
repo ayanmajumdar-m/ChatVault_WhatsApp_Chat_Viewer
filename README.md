@@ -37,7 +37,7 @@ npm run dev
 - `npm run build` - Build the app for production and refresh the static `out/` directory used by Capacitor.
 - `npm run start` - Run the production build.
 
-## Android / Capacitor
+## Android / Capacitor.
 
 Chat Vault is configured as a static Capacitor app for Android. The WebView loads the exported files from `out/`, and all core features remain client-side: IndexedDB, ZIP parsing, local media playback, and virtualized rendering.
 
