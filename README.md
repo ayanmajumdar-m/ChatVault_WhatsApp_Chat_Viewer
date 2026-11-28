@@ -98,7 +98,7 @@ pip install graphifyy
 graphify update .
 ```
 
-Set an LLM API key (e.g., `GEMINI_API_KEY`) to enable semantic extraction.
+
 
 ## Development notes
 
